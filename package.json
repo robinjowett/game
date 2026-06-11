@@ -1,15 +1,18 @@
 {
-  "name": "game",
-  "version": "0.0.0",
+  "name": "thread-and-throne",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Thread & Throne — a two-player couch co-op prototype about a dying mortal and a falling god.",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
-  },
-  "dependencies": {
-    "vue": "^3.0.4"
+    "build": "vite build",
+    "preview": "vite preview",
+    "smoke": "node test/smoke.mjs",
+    "shots": "node test/screenshots.mjs"
   },
   "devDependencies": {
-    "vite": "^1.0.0-rc.13",
-    "@vue/compiler-sfc": "^3.0.4"
+    "playwright": "^1.60.0",
+    "vite": "^7.0.0"
   }
 }
