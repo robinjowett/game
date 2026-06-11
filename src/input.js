@@ -1,11 +1,11 @@
 // Keyboard input shared by both players (one keyboard, couch co-op).
-// Player 1 (Lira):  A/D move, W or Space jump, E interact, hold Q to pray.
-// Player 2 (Ouran): Arrow keys drift, I eclipse, O raise ruins, P slow time.
+// Player 1 (Lira):  WASD move, Space jump, E interact, hold Q to pray.
+// Player 2 (Ouran): Arrows drift, I eclipse, O raise, P slow time, L still air.
 
 const GAME_KEYS = new Set([
   'KeyA', 'KeyD', 'KeyW', 'KeyS', 'Space', 'KeyE', 'KeyQ',
-  'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'KeyI', 'KeyO', 'KeyP',
-  'Enter', 'KeyR',
+  'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'KeyI', 'KeyO', 'KeyP', 'KeyL',
+  'Enter', 'KeyR', 'Digit1', 'Digit2', 'Digit3',
 ]);
 
 export function createInput(target) {

@@ -8,7 +8,87 @@
   <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
-  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="scene"></div>
+
+  <!-- HUD overlay -->
+  <div id="vignette"></div>
+  <div id="hud">
+    <div id="p1-panel" class="corner">
+      <div class="label lira">LIRA — thread</div>
+      <div id="strands"></div>
+    </div>
+    <div id="p2-panel" class="corner">
+      <div class="label ouran">OURAN — belief</div>
+      <div id="belief"><div id="belief-fill"></div></div>
+      <div id="belief-warning" class="hidden">HE IS FADING — STAY CLOSE, OR PRAY (Q)</div>
+      <div id="status"></div>
+    </div>
+
+    <div id="dialogue" class="hidden">
+      <div id="speaker"></div>
+      <div id="line"></div>
+    </div>
+
+    <div id="prompt" class="hidden"></div>
+
+    <div id="chapter-card" class="hidden">
+      <div id="card-name"></div>
+      <div id="card-sub"></div>
+    </div>
+
+    <div id="controls-l">P1 LIRA &nbsp; WASD move · Space jump · E use · hold Q pray</div>
+    <div id="controls-r">P2 OURAN &nbsp; arrows drift · I eclipse · O raise · P slow · L still air</div>
+  </div>
+
+  <!-- The choice at the Loom -->
+  <div id="finale" class="screen hidden">
+    <div class="finale-head">THE LOOM AWAITS A DECISION — MADE TOGETHER, OR NOT AT ALL</div>
+    <div class="finale-panels">
+      <div id="finale-lira" class="finale-panel">
+        <div class="who lira">LIRA</div>
+        <div class="pick"></div>
+      </div>
+      <div id="finale-ouran" class="finale-panel">
+        <div class="who ouran">OURAN</div>
+        <div class="pick"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Endings -->
+  <div id="end-screen" class="screen hidden">
+    <div id="end-title"></div>
+    <div id="end-lines"></div>
+    <div class="hint">Press R to climb again</div>
+  </div>
+
+  <div id="flash"></div>
+  <div id="fade"></div>
+
+  <!-- Title -->
+  <div id="title-screen" class="screen">
+    <h1>THREAD &amp; THRONE</h1>
+    <p class="tagline">A dying mortal. A falling god. One refusal, made together.</p>
+    <div class="columns">
+      <div>
+        <h2 class="lira">PLAYER 1 — LIRA, the mortal</h2>
+        <p>WASD &nbsp;move</p>
+        <p>Space &nbsp;jump</p>
+        <p>E &nbsp;pull levers</p>
+        <p>hold Q &nbsp;pray — restores Ouran</p>
+      </div>
+      <div>
+        <h2 class="ouran">PLAYER 2 — OURAN, the god</h2>
+        <p>Arrow keys &nbsp;drift</p>
+        <p>I &nbsp;eclipse the sun</p>
+        <p>O &nbsp;raise what the world swallowed</p>
+        <p>P &nbsp;slow time &nbsp;·&nbsp; L &nbsp;still the storm</p>
+      </div>
+    </div>
+    <p class="note">His power fades when he drifts from her — and burns bright when she believes.</p>
+    <p class="hint">Press ENTER to begin the climb &nbsp;·&nbsp; 1 / 2 / 3 to start at a chapter</p>
+  </div>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
